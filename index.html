@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Interativo</title>
+    <!-- Incluindo Leaflet CSS do CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Sidebar lateral contendo a lista e interações -->
+        <div id="sidebar">
+            <h2>Meus Locais</h2>
+            <p><small>Clique no mapa da cidade para adicionar um novo ponto de interesse.</small></p>
+            <div id="file-actions" style="margin-bottom: 15px;">
+                <input type="file" id="import-file" accept=".json" style="display: none;">
+                <button id="import-btn" style="width: 100%; padding: 8px; margin-bottom: 5px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px;">Importar JSON</button>
+            </div>
+            <ul id="locations-list"></ul>
+            <button id="export-btn" style="display: none;">Exportar Dados (JSON)</button>
+        </div>
+        
+        <!-- Contenedor principal onde o mapa em imagem será gerado -->
+        <div id="map"></div>
+    </div>
+
+    <!-- Incluindo Leaflet JS do CDN -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Nosso script personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
